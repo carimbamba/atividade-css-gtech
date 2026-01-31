@@ -1,2 +1,13 @@
 # atividade-css-gtech
-Reproduzir a estrutura e o estilo visual da página conforme a imagem fornecida, utilizando as propriedades do Box Model, display, padding, border, entre outras de CSS.
+
+Pequena atividade para reproduzir um layout fornecido usando HTML e CSS. Foco em Box Model, display, padding, margin e outras propriedades de layout.
+
+**Preview:**
+
+![Preview](screenshot.png)
+
+**Como ver:** abra `index.html` no navegador ou use um servidor local (ex.: Live Server).
+
+**Tecnologias:** HTML · CSS
+
+**Autoria:** Pedro Vinicius Rodrigues
